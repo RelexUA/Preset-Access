@@ -1,3 +1,5 @@
+<img width="158" height="305" alt="image" src="https://github.com/user-attachments/assets/87a32ae8-b762-45ef-9b64-c3cf23a65fcb" />
+
 # Preset Access
 
 [English](README.md)
