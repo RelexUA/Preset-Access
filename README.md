@@ -1,3 +1,5 @@
+<img width="158" height="305" alt="image" src="https://github.com/user-attachments/assets/7a14c2e5-58c6-441b-ad50-8befd6a64841" />
+
 # Preset Access
 
 [Русский](README.ru.md)
