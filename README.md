@@ -39,3 +39,7 @@ A lightweight Windows tray app that switches Dolby Access presets in two clicks,
 ## Disclaimer
 
 Unofficial project, not affiliated with or endorsed by Dolby Laboratories. Dolby and Dolby Access are trademarks of Dolby Laboratories.
+
+## Credits
+
+Created with the help of Claude.
